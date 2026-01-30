@@ -1,50 +1,9 @@
-# Welcome to your Expo app 👋
+# Welcome to my bmr calculator app 
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+<img width="279" height="596" alt="Screenshot 2026-01-30 220127" src="https://github.com/user-attachments/assets/231d475f-319a-4d86-8bb0-732767a68082" />
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<img width="275" height="587" alt="man no input" src="https://github.com/user-attachments/assets/064bf90d-0f12-42aa-8f1c-7bee27e92518" />
+<img width="276" height="588" alt="woman no input" src="https://github.com/user-attachments/assets/ec42d41a-5e9b-45ca-b2eb-94d21875749a" />
+<img width="269" height="591" alt="man" src="https://github.com/user-attachments/assets/272868da-3581-4677-bde2-0ca19d75377f" />
+<img width="275" height="588" alt="woman" src="https://github.com/user-attachments/assets/1913de79-e95b-45cc-bb68-a0d2f68c91f1" />
